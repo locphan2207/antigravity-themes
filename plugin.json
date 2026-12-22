@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "antigravity-themes",
+  "displayName": "Custom Theme Collection",
+  "version": "1.0.0",
+  "description": "Personal collection of custom Google Antigravity App and CLI themes with painterly wallpapers and WCAG AA verified palettes.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Add a new custom theme to this theme collection repository",
+    "Adjust colors or wallpapers for an existing theme in themes/"
+  ],
+  "repository": "https://github.com/locphan2207/antigravity-themes",
+  "license": "MIT",
+  "keywords": [
+    "themes",
+    "custom-themes",
+    "christmas",
+    "dark",
+    "wallpapers"
+  ]
+}

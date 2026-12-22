@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="colVeil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#081E26" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#0A242D" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#081E26" stop-opacity="0.94"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#colVeil)"/>
+  <line x1="0.5" y1="0" x2="0.5" y2="900" stroke="#E8B84B" stroke-opacity="0.18" stroke-width="1"/>
+  <line x1="899.5" y1="0" x2="899.5" y2="900" stroke="#E8B84B" stroke-opacity="0.18" stroke-width="1"/>
+</svg>

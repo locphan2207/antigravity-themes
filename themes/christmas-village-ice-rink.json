@@ -1,0 +1,62 @@
+{
+  "id": "christmas-village-ice-rink",
+  "label": "Village Ice Rink",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B252E",
+    "foreground": "#F4ECE0",
+    "primary": "#E2B552",
+    "primaryForeground": "#1C1204",
+    "codeForeground": "#F7D994",
+    "sidebar": "#071B22",
+    "card": "#11313C",
+    "homeGlow": "#E2B55240",
+    "border": "#E2B55233",
+    "cardBorder": "#E2B55226",
+    "link": "#9BD0E0",
+    "success": "#78C79B",
+    "warning": "#F3C36E",
+    "error": "#E87A7C",
+    "sidebarStrong": "#05141A",
+    "cardStrong": "#173F4D",
+    "borderStrong": "#E2B55259",
+    "cardBorderStrong": "#E2B55242"
+  },
+  "syntax": {
+    "comment": "#8FB2BD",
+    "punctuation": "#BFD0D6",
+    "property": "#AEDCE8",
+    "deleted": "#E87A7C",
+    "inserted": "#78C79B",
+    "tag": "#E88385",
+    "constant": "#F0B982",
+    "number": "#F5CA6E",
+    "string": "#82CFA4",
+    "attrName": "#E2B552",
+    "builtin": "#9BD0E0",
+    "operator": "#CADAE0",
+    "variable": "#F4ECE0",
+    "attrValue": "#82CFA4",
+    "keyword": "#E88385",
+    "function": "#9BD0E0",
+    "className": "#F7DFA3",
+    "regex": "#F3C36E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/christmas-village-ice-rink/home.jpg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/christmas-village-ice-rink/chat.jpg",
+      "rendering": "auto",
+      "opacity": 0.88
+    },
+    "chatColumn": {
+      "src": "assets/christmas-village-ice-rink/column.svg",
+      "rendering": "auto",
+      "opacity": 0.84
+    }
+  }
+}
